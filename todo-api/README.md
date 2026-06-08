@@ -35,6 +35,7 @@ POST/tasks Cria uma tarefa
 PUT/tasks/{id} Atualiza uma tarefa
 PATCH/tasks/{id}/complete Marca como concluída
 DELETE/tasks/{id} Remove uma tarefa
+
 📂 Estrutura do projeto
 todo-api/
 ├── app/
